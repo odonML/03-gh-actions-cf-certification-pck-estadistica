@@ -1,0 +1,28 @@
+{
+  "name": "@odonml/03-gh-actions-cf-certification-pck-estadistica",
+  "version": "1.0.1",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/odonML/03-gh-actions-cf-certification-pck-estadistica.git"
+  },
+  "keywords": [],
+  "author": "odonML",
+  "license": "MIT",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com/"
+  },
+  "bugs": {
+    "url": "https://github.com/odonML/03-gh-actions-cf-certification-pck-estadistica/issues"
+  },
+  "homepage": "https://github.com/odonML/03-gh-actions-cf-certification-pck-estadistica#readme",
+  "description": "Funciones estadísticas y generación de gráficas con Node.js",
+  "dependencies": {
+    "canvas": "^3.1.0",
+    "chart.js": "^4.4.9",
+    "chartjs-node-canvas": "^5.0.0"
+  }
+}
